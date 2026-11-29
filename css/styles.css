@@ -99,7 +99,8 @@ p { margin: 0 0 1em; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .hero h1 { font-size: clamp(2.6rem, 7.4vw, 5.4rem); }
-.hero__lead { font-size: clamp(1.15rem, 2.2vw, 1.45rem); color: var(--on-night-muted); max-width: 36em; margin: 28px 0 40px; line-height: 1.55; }
+.hero__role { font-size: clamp(1.4rem, 3vw, 2.1rem); font-weight: 700; color: #8fb6ff; margin: 22px 0 0; line-height: 1.25; letter-spacing: -0.01em; }
+.hero__lead { font-size: clamp(1.15rem, 2.2vw, 1.45rem); color: var(--on-night-muted); max-width: 36em; margin: 18px 0 40px; line-height: 1.55; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
 .btn {
