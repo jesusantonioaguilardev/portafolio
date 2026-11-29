@@ -25,6 +25,8 @@ respeta la preferencia de movimiento reducido del sistema.
 - **Agregar un proyecto:** copia un bloque `<article class="project">` en `index.html`, agrega la captura en `img/`
   y sus textos en inglés en `js/main.js`.
 - El idioma se puede abrir directo con `?lang=en`; la elección se recuerda en el navegador.
+- **Después de cambiar `css/styles.css` o `js/main.js`**, sube el número de `?v=` en sus enlaces de `index.html`
+  para que los navegadores descarguen la versión nueva y no usen la guardada.
 
 ## Ver en local
 
