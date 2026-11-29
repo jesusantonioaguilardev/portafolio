@@ -20,8 +20,6 @@
     'about.edu.d': 'Computer Systems Engineering · Instituto Tecnológico de Hermosillo',
     'about.hack.t': 'Hackathons',
     'about.hack.d': 'NASA Space Apps Challenge 2026 · ELOISE, team SahuaroSpace',
-    'about.work.t': 'Experience',
-    'about.work.d': 'OXXO · Store associate: customer service, cash handling, inventory and teamwork under pressure',
     'projects.title': 'Projects',
     'umbral.alt': 'Sign-in screen of the Umbral web dashboard',
     'umbral.p': 'A platform for gated communities: QR access control, fees and billing, community and reports. Residents create passes for their visitors and send them over WhatsApp; at the gate, the guard scans the QR code. Management works from a web dashboard. The app, the dashboard and the database share a single Supabase project.',
