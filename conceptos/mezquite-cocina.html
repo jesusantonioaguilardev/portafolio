@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mezquite · Cocina Sonorense</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16110d;--ink:#f3e9dc;--muted:#b9a993;--ember:#d9763a;--gold:#e8b560;--card:#201912;--line:#3a2d22}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+header{position:absolute;inset:0 0 auto 0;z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;height:80px}
+.logo{font-family:"Playfair Display",serif;font-size:1.6rem;font-weight:700;letter-spacing:.02em}
+.logo span{color:var(--ember)}
+.links{display:flex;gap:30px;font-size:.92rem;color:var(--muted)}
+.links a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--ember);color:#1a120c;padding:13px 24px;border-radius:4px;font-weight:700;font-size:.92rem;letter-spacing:.03em;transition:.2s}
+.btn:hover{background:var(--gold)}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.hero{min-height:92vh;display:flex;align-items:center;background:radial-gradient(ellipse at 75% 60%,rgba(217,118,58,.45),transparent 55%),radial-gradient(ellipse at 20% 100%,rgba(232,181,96,.18),transparent 50%),linear-gradient(180deg,#0f0b08,#16110d);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;bottom:-120px;width:560px;height:560px;border-radius:50%;border:1px solid rgba(232,181,96,.25);box-shadow:0 0 0 60px rgba(232,181,96,.04),0 0 0 140px rgba(232,181,96,.03)}
+.kicker{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.78rem}
+h1{font-family:"Playfair Display",serif;font-size:clamp(2.6rem,7vw,5.4rem);line-height:1.02;margin:18px 0 22px;max-width:760px}
+h1 i{color:var(--ember)}
+.lead{color:var(--muted);font-size:1.1rem;max-width:480px;margin-bottom:32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:96px 0}
+h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,4vw,3rem);margin:10px 0 16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.plate{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,#7a3b1c 0 18%,#b4552a 19% 30%,#2a1f17 31% 60%,#e9dfcf 61% 66%,#16110d 67%);box-shadow:0 30px 80px rgba(217,118,58,.25)}
+.muted{color:var(--muted)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:40px}
+.item{display:flex;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px dashed var(--line)}
+.item h4{font-size:1.05rem}
+.item p{color:var(--muted);font-size:.9rem}
+.price{color:var(--gold);font-weight:700;white-space:nowrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.tab{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:.88rem;cursor:pointer;color:var(--muted);background:none;font-family:inherit}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hours{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.box{background:var(--card);border:1px solid var(--line);padding:32px;border-radius:8px}
+.box h3{font-family:"Playfair Display",serif;font-size:1.4rem;margin-bottom:10px;color:var(--gold)}
+.reserve{background:linear-gradient(120deg,#d9763a,#b4552a);color:#1a120c;border-radius:12px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.reserve h2{margin:0}
+.reserve .btn{background:#1a120c;color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:.85rem}
+.concept{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.7rem;padding:3px 10px;border-radius:999px;margin-left:8px;letter-spacing:.06em}
+@media(max-width:860px){.links{display:none}.split,.menu{grid-template-columns:1fr}.hours{grid-template-columns:1fr}.reserve{padding:32px}.plate{max-width:320px;margin:auto}section{padding:64px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">Mezquite<span>.</span></a>
+  <div class="links"><a href="#historia">Historia</a><a href="#menu">Menú</a><a href="#visita">Visítanos</a></div>
+  <a class="btn" href="#reservar">Reservar</a>
+</nav></div></header>
+
+<div class="hero"><div class="wrap">
+  <span class="kicker">Cocina sonorense · Al carbón</span>
+  <h1>El sabor del desierto, <i>a fuego lento</i>.</h1>
+  <p class="lead">Cortes, tortillas de harina hechas a mano y recetas de familia, cocinadas sobre leña de mezquite.</p>
+  <div class="cta"><a class="btn" href="#reservar">Reserva tu mesa</a><a class="btn line" href="#menu">Ver menú</a></div>
+</div></div>
+
+<main class="wrap">
+  <section id="historia" class="split">
+    <div class="plate" aria-hidden="true"></div>
+    <div>
+      <span class="kicker">Nuestra historia</span>
+      <h2>Tres generaciones frente al asador</h2>
+      <p class="muted">Lo que empezó como una carne asada de domingo se convirtió en un lugar para compartir. Seleccionamos carne de ranchos de la región y cocinamos cada pieza sobre brasas de mezquite, como se ha hecho siempre en el norte.</p>
+    </div>
+  </section>
+
+  <section id="menu">
+    <span class="kicker">Menú</span>
+    <h2>Para compartir (o no)</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-t="cortes">Cortes</button>
+      <button class="tab" data-t="antojos">Antojos</button>
+      <button class="tab" data-t="bebidas">Bebidas</button>
+    </div>
+    <div class="menu" id="menuList"></div>
+  </section>
+
+  <section id="visita">
+    <div class="hours">
+      <div class="box"><h3>Horario</h3><p class="muted">Mar–Jue 13:00–23:00<br>Vie–Sáb 13:00–01:00<br>Dom 12:00–20:00</p></div>
+      <div class="box"><h3>Ubicación</h3><p class="muted">Dirección de ejemplo<br>Estacionamiento propio</p></div>
+      <div class="box"><h3>Eventos</h3><p class="muted">Terraza privada para hasta 40 personas. Cotiza tu evento por WhatsApp.</p></div>
+    </div>
+  </section>
+
+  <section id="reservar">
+    <div class="reserve"><h2>¿Mesa para esta noche?</h2><a class="btn" href="#reservar">Reservar por WhatsApp</a></div>
+  </section>
+</main>
+<footer><div class="wrap">© Mezquite Cocina Sonorense <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+const data={
+ cortes:[["Rib eye 400 g","Con papa al carbón y frijoles maneados","$480"],["Arrachera","Marinada de la casa, cebollitas y guacamole","$320"],["Tomahawk 1 kg","Para dos, con guarniciones","$1,150"],["Picaña","Corte jugoso con chimichurri de chiltepín","$360"]],
+ antojos:[["Quesadillas de harina","Queso regional y carne asada","$140"],["Caramelos","Tortilla de harina, carne y queso fundido","$150"],["Coyotas de postre","Rellenas de piloncillo, con helado","$90"],["Gallina pinta","Caldo tradicional de la región","$130"]],
+ bebidas:[["Bacanora de la casa","Servido con naranja y sal de chiltepín","$110"],["Agua de coyotas","Receta especial de temporada","$55"],["Cerveza artesanal","Selección de cervecerías locales","$85"],["Limonada de chiltepín","Picosita y refrescante","$60"]]};
+const list=document.getElementById('menuList');
+function show(k){list.innerHTML=data[k].map(([n,d,p])=>`<div class="item"><div><h4>${n}</h4><p>${d}</p></div><span class="price">${p}</span></div>`).join('')}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');show(b.dataset.t)});
+show('cortes');
+</script>
+</body>
+</html>

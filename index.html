@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jesús Antonio Aguilar Corrales · Desarrollador fullstack</title>
+  <meta name="description" content="Portafolio de Jesús Antonio Aguilar Corrales, desarrollador fullstack web y móvil en Hermosillo, Sonora.">
+  <meta property="og:title" content="Jesús Antonio Aguilar Corrales · Desarrollador fullstack">
+  <meta property="og:description" content="Proyectos web y móviles: Umbral, EcoTrace, ELOISE, SentIA, Sonora Verde, Clínica Los Altos y AMEB.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#proyectos" data-i18n="skip">Saltar a los proyectos</a>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg>Jesús Aguilar</a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="sr-only" data-i18n="menu">Menú</span>
+        <span class="menu-btn__bar"></span><span class="menu-btn__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero night" id="inicio">
+      <canvas class="sky" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="hero__mark" aria-hidden="true"><span class="orbit"></span><span class="planet">JA</span></div>
+        <h1>Jesús Antonio<br>Aguilar Corrales</h1>
+        <p class="hero__lead" data-i18n="hero.lead">Desarrollador fullstack, web y móvil. Construyo aplicaciones completas, de la base de datos y el servidor a la pantalla, desde Hermosillo, Sonora.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#proyectos" data-i18n="hero.cta1">Ver proyectos</a>
+          <a class="btn" href="#contacto" data-i18n="hero.cta2">Contacto</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre-mi">
+      <div class="wrap about">
+        <h2 data-i18n="about.title">Sobre mí</h2>
+        <div class="about__body">
+          <p data-i18n="about.p1">Soy desarrollador fullstack y estudio Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Hermosillo. Trabajo en todas las capas de un proyecto: bases de datos con PostgreSQL y SQL Server, APIs con Node.js y NestJS, paneles web con JavaScript y apps Android con Kotlin.</p>
+          <p data-i18n="about.p2">Muchos de mis proyectos giran en torno a la salud y a mi ciudad. Busco crecer como desarrollador de software junior en un equipo donde pueda aportar desde el primer día.</p>
+          <dl class="facts">
+            <div>
+              <dt data-i18n="about.edu.t">Formación</dt>
+              <dd data-i18n="about.edu.d">Ingeniería en Sistemas Computacionales · Instituto Tecnológico de Hermosillo</dd>
+            </div>
+            <div>
+              <dt data-i18n="about.hack.t">Hackatones</dt>
+              <dd><span class="line">Smart City Hackathon 2026 · EcoTrace</span><span class="line" data-i18n="about.hack.d">NASA Space Apps Challenge 2026 · ELOISE, equipo SahuaroSpace</span></dd>
+            </div>
+            <div>
+              <dt data-i18n="about.work.t">Experiencia</dt>
+              <dd data-i18n="about.work.d">OXXO · Empleado multifuncional: atención al cliente, caja, inventarios y trabajo en equipo bajo presión</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--projects" id="proyectos">
+      <div class="wrap">
+        <h2 data-i18n="projects.title">Proyectos</h2>
+
+        <article class="project">
+          <figure class="shot">
+            <img src="img/umbral-web.webp" width="1440" height="900" loading="lazy" alt="Pantalla de inicio de sesión del panel web de Umbral" data-i18n-alt="umbral.alt">
+          </figure>
+          <div class="project__text">
+            <h3>Umbral</h3>
+            <p data-i18n="umbral.p">Plataforma para condominios: control de accesos con QR, cuotas y cobranza, comunidad y reportes. Los residentes crean pases para sus visitas y los envían por WhatsApp; en la caseta, el guardia escanea el QR. La administración trabaja desde un panel web. La app, el panel y la base de datos comparten un mismo proyecto de Supabase.</p>
+            <ul class="tags"><li>Kotlin Multiplatform</li><li>Compose Multiplatform</li><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li></ul>
+            <p class="links">
+              <a href="https://jesusantonioaguilardev.github.io/Umbral-Web/" target="_blank" rel="noopener" data-i18n="umbral.l1">Panel web</a>
+              <a href="https://github.com/jesusantonioaguilardev/Umbral-App" target="_blank" rel="noopener" data-i18n="umbral.l2">Código de la app</a>
+              <a href="https://github.com/jesusantonioaguilardev/Umbral-Web" target="_blank" rel="noopener" data-i18n="umbral.l3">Código del panel</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="shot">
+            <img src="img/ecotrace.webp" width="1440" height="900" loading="lazy" alt="Panel de EcoTrace con el mapa de Hermosillo, los camiones en ruta y el avance de cada ruta" data-i18n-alt="eco.alt">
+          </figure>
+          <div class="project__text">
+            <h3>EcoTrace</h3>
+            <p data-i18n="eco.p">Proyecto en equipo para el Smart City Hackathon 2026. Panel web para empresas de recolección de residuos que muestra en tiempo real dónde están los camiones, cuánto llevan recolectado, el avance de cada ruta y las incidencias. Incluye una app web para el chofer, instalable en el celular, con GPS y comprobantes con foto, además de inicio de sesión por roles y reportes en CSV. Es un prototipo funcional con datos simulados.</p>
+            <ul class="tags"><li>JavaScript</li><li>Leaflet</li><li>Chart.js</li><li>PWA</li><li>HTML</li><li>CSS</li></ul>
+            <p class="note" data-i18n="eco.note">Repositorio privado del equipo.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="shot shot--phone shot--dark">
+            <img src="img/eloise-app.webp" width="540" height="1200" loading="lazy" alt="Pantalla de inicio de la app ELOISE con el personaje Luma y los signos vitales" data-i18n-alt="eloise.alt">
+          </figure>
+          <div class="project__text">
+            <h3>ELOISE · Mission Care System</h3>
+            <p data-i18n="eloise.p">Proyecto en equipo para el NASA Space Apps Challenge 2026. Un compañero con voz y personalidad conversa con los astronautas mientras el sistema vigila radiación, oxígeno, frecuencia cardiaca, sueño y estado de ánimo, y avisa al médico de vuelo a tiempo. Incluye una app Android, un panel web para el médico y un servidor que genera las respuestas y las voces.</p>
+            <ul class="tags"><li>Kotlin</li><li>Compose Multiplatform</li><li>Node.js</li><li>OpenAI</li><li>ElevenLabs</li><li>Supabase</li></ul>
+            <p class="links">
+              <a href="https://github.com/jesusantonioaguilardev/SahuaroSpace" target="_blank" rel="noopener" data-i18n="eloise.l1">Código</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="shot shot--phone shot--soft">
+            <img src="img/sentia-app.webp" width="448" height="995" loading="lazy" alt="Diseño de la pantalla de inicio de SentIA" data-i18n-alt="sentia.alt">
+            <figcaption data-i18n="sentia.cap">Diseño de la interfaz</figcaption>
+          </figure>
+          <div class="project__text">
+            <h3>SentIA</h3>
+            <p data-i18n="sentia.p1">App de apoyo emocional asistida por IA. No diagnostica ni sustituye la atención profesional.</p>
+            <p data-i18n="sentia.p2">Empezó como prototipo en equipo para la materia de Ingeniería de Software: una app Android para el paciente y un software de monitoreo para el psicólogo, con alertas en tiempo real y botón de emergencia. Hoy la continúo como app en Flutter con un backend en NestJS, por ahora en su primera etapa.</p>
+            <ul class="tags"><li>Flutter</li><li>NestJS</li><li>PostgreSQL</li><li>Kotlin</li><li>Express</li><li>SQL Server</li></ul>
+            <p class="links">
+              <a href="https://github.com/jesusantonioaguilardev/SentIA" target="_blank" rel="noopener" data-i18n="sentia.l1">Código de la app</a>
+              <a href="https://github.com/jesusantonioaguilardev/SentIA-IngSoftware" target="_blank" rel="noopener" data-i18n="sentia.l2">Prototipo de la materia</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="shot">
+            <img src="img/sonora-verde.webp" width="1440" height="900" loading="lazy" alt="Mapa de colonias de Hermosillo con el diagnóstico de reforestación de una colonia" data-i18n-alt="sonora.alt">
+          </figure>
+          <div class="project__text">
+            <h3>Sonora Verde</h3>
+            <p data-i18n="sonora.p">Simulador de reforestación urbana para Hermosillo. Al tocar una colonia en el mapa muestra su población, densidad, terreno utilizable y temperatura estimada, y calcula cuántos árboles plantar y qué especies nativas usar, como el palo fierro y el huizache.</p>
+            <ul class="tags"><li>JavaScript</li><li>Leaflet</li><li>HTML</li><li>CSS</li></ul>
+            <p class="links">
+              <a href="https://hermosillo-verde.vercel.app/" target="_blank" rel="noopener" data-i18n="sonora.l1">Ver el simulador</a>
+              <a href="https://github.com/jesusantonioaguilardev/HermosilloVerde" target="_blank" rel="noopener" data-i18n="sonora.l2">Código</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="shot">
+            <img src="img/losaltos-editorial.webp" width="1440" height="900" loading="lazy" alt="Página de inicio de la versión editorial del sitio de Clínica Los Altos" data-i18n-alt="altos.alt">
+          </figure>
+          <div class="project__text">
+            <h3 data-i18n="altos.t">Clínica Los Altos</h3>
+            <p data-i18n="altos.p">Dos propuestas de sitio web para una clínica de salud mental y adicciones en Hermosillo: un rediseño moderno y una versión editorial. Las dos están en español e inglés y se adaptan al celular.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="links">
+              <a href="https://jesusantonioaguilardev.github.io/LosAltos-editorial/" target="_blank" rel="noopener" data-i18n="altos.l1">Versión editorial</a>
+              <a href="https://jesusantonioaguilardev.github.io/LosAltos-nuevo/" target="_blank" rel="noopener" data-i18n="altos.l2">Rediseño moderno</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="shot">
+            <img src="img/ameb.webp" width="1440" height="900" loading="lazy" alt="Página de inicio del sitio de AMEB con un equipo médico en un procedimiento de endoscopía" data-i18n-alt="ameb.alt">
+          </figure>
+          <div class="project__text">
+            <h3>AMEB</h3>
+            <p data-i18n="ameb.p">Sitio web de la Asociación Mexicana de Endoscopía Bariátrica: quiénes son, membresía, consejo directivo y un directorio de miembros con filtro por especialidad, que se actualiza desde un solo archivo de datos.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="links">
+              <a href="https://ameb-three.vercel.app/" target="_blank" rel="noopener" data-i18n="ameb.l1">Ver el sitio</a>
+              <a href="https://github.com/jesusantonioaguilardev/AMEB" target="_blank" rel="noopener" data-i18n="ameb.l2">Código</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <figure class="shot">
+            <img src="img/conceptos.webp" width="1440" height="900" loading="lazy" alt="Tres sitios de muestra: un centro de psicología, una clínica dental y un restaurante" data-i18n-alt="conc.alt">
+          </figure>
+          <div class="project__text">
+            <h3 data-i18n="conc.t">Conceptos de diseño web</h3>
+            <p data-i18n="conc.p">Tres sitios de muestra para negocios ficticios: un centro de psicología, una clínica dental y un restaurante de cocina sonorense. Cada uno tiene su propio estilo y muestra funciones que se pueden adaptar a la marca de un cliente.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="links">
+              <a href="conceptos/" target="_blank" rel="noopener" data-i18n="conc.l1">Ver los conceptos</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="habilidades">
+      <div class="wrap">
+        <h2 data-i18n="skills.title">Habilidades</h2>
+        <div class="skills">
+          <div class="skill">
+            <h3 data-i18n="skills.lang">Lenguajes</h3>
+            <p>Kotlin · Java · JavaScript · C# · Dart · SQL</p>
+          </div>
+          <div class="skill">
+            <h3 data-i18n="skills.mobile">Móvil</h3>
+            <p>Android · Jetpack Compose · Kotlin Multiplatform · Flutter</p>
+          </div>
+          <div class="skill">
+            <h3>Web</h3>
+            <p>HTML · CSS · React · Next.js · Tailwind CSS</p>
+          </div>
+          <div class="skill">
+            <h3 data-i18n="skills.back">Backend y datos</h3>
+            <p>Node.js · NestJS · .NET · PostgreSQL · SQL Server · MySQL · Supabase</p>
+          </div>
+          <div class="skill">
+            <h3 data-i18n="skills.tools">Herramientas</h3>
+            <p>Git · GitHub · Docker · Android Studio · n8n · Scrum</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact night" id="contacto">
+      <canvas class="sky" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <h2 data-i18n="contact.title">Contacto</h2>
+        <p class="contact__lead" data-i18n="contact.lead">¿Tienes un proyecto o una vacante? Escríbeme.</p>
+        <ul class="contact">
+          <li><span data-i18n="contact.mail">Correo</span><a href="mailto:jesusantonioaguilar.dev@gmail.com">jesusantonioaguilar.dev@gmail.com</a></li>
+          <li><span data-i18n="contact.phone">Teléfono y WhatsApp</span><span class="contact__value"><a href="tel:+526621448882">662 144 8882</a> · <a href="https://wa.me/526621448882" target="_blank" rel="noopener">WhatsApp</a></span></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/antonio-aguilar-468565422" target="_blank" rel="noopener">antonio-aguilar-468565422</a></li>
+          <li><span>GitHub</span><a href="https://github.com/jesusantonioaguilardev" target="_blank" rel="noopener">jesusantonioaguilardev</a></li>
+          <li><span data-i18n="contact.city">Ciudad</span><span class="contact__value" data-i18n="contact.cityv">Hermosillo, Sonora, México</span></li>
+        </ul>
+      </div>
+      <footer class="footer">
+        <div class="wrap">© <span id="year">2026</span> Jesús Antonio Aguilar Corrales</div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

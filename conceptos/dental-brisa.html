@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brisa · Clínica Dental</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#0f2233;--muted:#5b6b7a;--blue:#1f7ae0;--blue-2:#e8f2fd;--mint:#2bc4a3;--soft:#f4f8fc}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.top{background:var(--ink);color:#cfe0f0;font-size:.82rem;padding:8px 0;text-align:center}
+nav{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{font-weight:800;font-size:1.35rem;display:flex;align-items:center;gap:8px}
+.logo i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--mint));display:inline-block}
+.links{display:flex;gap:28px;font-size:.93rem;color:var(--muted);font-weight:500}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 22px;border-radius:12px;font-weight:700;font-size:.93rem;transition:.2s;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(31,122,224,.3)}
+.btn.alt{background:var(--blue-2);color:var(--blue)}
+.hero{background:linear-gradient(180deg,var(--soft),#fff);padding:64px 0 80px}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid #dbe7f3;padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:600;color:var(--blue)}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--mint)}
+h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:18px 0}
+h1 span{background:linear-gradient(90deg,var(--blue),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.08rem;max-width:500px;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:32px;margin-top:36px;flex-wrap:wrap}
+.stats strong{display:block;font-size:1.6rem;font-weight:800}
+.stats small{color:var(--muted)}
+.visual{position:relative;aspect-ratio:1;border-radius:32px;background:linear-gradient(145deg,#cfe4fb,#e9fbf6);display:grid;place-items:center}
+.visual svg{width:46%}
+.float{position:absolute;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 12px 30px rgba(15,34,51,.1);font-size:.85rem;font-weight:600}
+.f1{top:10%;left:-6%}.f2{bottom:12%;right:-4%}
+.float small{display:block;color:var(--muted);font-weight:500}
+section{padding:80px 0}
+.center{text-align:center;max-width:640px;margin:0 auto 44px}
+h2{font-size:clamp(1.8rem,3.5vw,2.5rem);font-weight:800;letter-spacing:-.01em;margin-bottom:10px}
+.muted{color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{border:1px solid #e3ecf5;border-radius:20px;padding:26px;transition:.2s}
+.svc:hover{border-color:var(--blue);box-shadow:0 10px 28px rgba(31,122,224,.1)}
+.svc .ic{width:46px;height:46px;border-radius:14px;background:var(--blue-2);display:grid;place-items:center;margin-bottom:14px;font-size:1.3rem}
+.svc h3{font-size:1.05rem;margin-bottom:6px}
+.svc p{font-size:.9rem;color:var(--muted)}
+.booking{background:var(--ink);color:#fff;border-radius:28px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.booking p{color:#b8c9da}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.slot{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;padding:10px;border-radius:10px;font-family:inherit;cursor:pointer;font-weight:600}
+.slot.on{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.days{display:flex;gap:8px;flex-wrap:wrap}
+.day{flex:1;min-width:58px;text-align:center;background:rgba(255,255,255,.06);border-radius:12px;padding:10px 4px;font-size:.8rem;cursor:pointer;border:1px solid transparent}
+.day strong{display:block;font-size:1.1rem}
+.day.on{border-color:var(--mint)}
+#msg{margin-top:12px;color:var(--mint);font-weight:600;min-height:1.4em}
+.faq details{border-bottom:1px solid #e3ecf5;padding:18px 0}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.faq summary:after{content:"+";color:var(--blue);font-size:1.3rem}
+.faq details[open] summary:after{content:"–"}
+.faq p{color:var(--muted);margin-top:8px}
+footer{background:var(--soft);padding:36px 0;color:var(--muted);font-size:.85rem}
+.concept{display:inline-block;background:var(--ink);color:#fff;font-size:.7rem;padding:3px 10px;border-radius:999px;margin-left:8px;letter-spacing:.05em}
+@media(max-width:900px){.links{display:none}.hgrid,.booking{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}.booking{padding:28px}.f1{left:4%}.f2{right:4%}}
+@media(max-width:520px){.services{grid-template-columns:1fr}.slots{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="top">Primera valoración sin costo · Facilidades de pago</div>
+<div class="wrap"><nav>
+  <a class="logo" href="#"><i></i>Brisa Dental</a>
+  <div class="links"><a href="#servicios">Tratamientos</a><a href="#agenda">Agenda</a><a href="#faq">Preguntas</a></div>
+  <a class="btn" href="#agenda">Agendar</a>
+</nav></div>
+
+<div class="hero"><div class="wrap hgrid">
+  <div>
+    <span class="pill"><b></b>Citas disponibles esta semana</span>
+    <h1>Sonríe con <span>confianza</span>, sin miedo al dentista.</h1>
+    <p class="lead">Odontología general, ortodoncia y estética dental con tecnología digital y un trato que te hace sentir en casa.</p>
+    <div class="cta"><a class="btn" href="#agenda">Agenda tu valoración</a><a class="btn alt" href="#servicios">Ver tratamientos</a></div>
+    <div class="stats"><div><strong>6</strong><small>especialidades</small></div><div><strong>Lun–Sáb</strong><small>horario extendido</small></div><div><strong>MSI</strong><small>en tratamientos</small></div></div>
+  </div>
+  <div class="visual" aria-hidden="true">
+    <svg viewBox="0 0 100 110" fill="#fff" stroke="#1f7ae0" stroke-width="3"><path d="M50 14c-10-8-34-10-38 12-3 16 6 26 10 46 3 16 6 30 13 30 8 0 7-26 15-26s7 26 15 26c7 0 10-14 13-30 4-20 13-30 10-46-4-22-28-20-38-12z"/></svg>
+    <div class="float f1">Limpieza dental<small>Hoy · 17:30</small></div>
+    <div class="float f2">Ortodoncia invisible<small>Valoración digital</small></div>
+  </div>
+</div></div>
+
+<main class="wrap">
+  <section id="servicios">
+    <div class="center"><h2>Tratamientos</h2><p class="muted">Todo lo que tu sonrisa necesita en un solo lugar.</p></div>
+    <div class="services">
+      <div class="svc"><div class="ic">🦷</div><h3>Limpieza y prevención</h3><p>Profilaxis, selladores y revisión completa.</p></div>
+      <div class="svc"><div class="ic">✨</div><h3>Blanqueamiento</h3><p>Resultados visibles desde la primera sesión.</p></div>
+      <div class="svc"><div class="ic">😁</div><h3>Ortodoncia</h3><p>Brackets estéticos y alineadores invisibles.</p></div>
+      <div class="svc"><div class="ic">🔩</div><h3>Implantes</h3><p>Planeación digital y materiales certificados.</p></div>
+      <div class="svc"><div class="ic">🩺</div><h3>Endodoncia</h3><p>Tratamiento de conductos con anestesia cómoda.</p></div>
+      <div class="svc"><div class="ic">👶</div><h3>Odontopediatría</h3><p>Consultas amigables para los más pequeños.</p></div>
+      <div class="svc"><div class="ic">💎</div><h3>Carillas</h3><p>Diseño de sonrisa personalizado.</p></div>
+      <div class="svc"><div class="ic">🚑</div><h3>Urgencias</h3><p>Atención el mismo día para dolor o fracturas.</p></div>
+    </div>
+  </section>
+
+  <section id="agenda">
+    <div class="booking">
+      <div><h2>Agenda en 30 segundos</h2><p>Elige el día y la hora que te acomode. Te confirmamos por WhatsApp.</p></div>
+      <div>
+        <div class="days" id="days"></div>
+        <div class="slots" id="slots"></div>
+        <button class="btn" id="book" style="width:100%">Confirmar cita</button>
+        <div id="msg"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" style="max-width:760px;margin:0 auto">
+    <div class="center"><h2>Preguntas frecuentes</h2></div>
+    <details><summary>¿La valoración tiene costo?</summary><p>No, la primera valoración es gratuita e incluye un plan de tratamiento.</p></details>
+    <details><summary>¿Aceptan pagos a meses?</summary><p>Sí, contamos con meses sin intereses en tratamientos seleccionados.</p></details>
+    <details><summary>¿Atienden urgencias?</summary><p>Sí, reservamos espacios diarios para urgencias dentales.</p></details>
+  </section>
+</main>
+<footer><div class="wrap">© Brisa Clínica Dental <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+const days=document.getElementById('days'),slots=document.getElementById('slots'),msg=document.getElementById('msg');
+const names=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];let sel={d:null,h:null};
+for(let i=1,n=0;n<5;i++){const d=new Date();d.setDate(d.getDate()+i);if(d.getDay()===0)continue;n++;
+ const el=document.createElement('div');el.className='day';el.innerHTML=`${names[d.getDay()]}<strong>${d.getDate()}</strong>`;
+ el.onclick=()=>{document.querySelectorAll('.day').forEach(x=>x.classList.remove('on'));el.classList.add('on');sel.d=el.textContent};days.appendChild(el)}
+['09:00','10:30','12:00','13:30','16:00','17:30','18:30','19:30'].forEach(h=>{const b=document.createElement('button');b.className='slot';b.textContent=h;
+ b.onclick=()=>{document.querySelectorAll('.slot').forEach(x=>x.classList.remove('on'));b.classList.add('on');sel.h=h};slots.appendChild(b)});
+document.getElementById('book').onclick=()=>{msg.textContent=sel.d&&sel.h?`Listo: cita solicitada a las ${sel.h}. (Demo)`:'Elige un día y una hora.'};
+</script>
+</body>
+</html>
