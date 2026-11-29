@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filo · Barber Club</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111110;--panel:#1b1a18;--ink:#f1ece2;--muted:#a59d8f;--brass:#c9a45c;--line:#2c2a26}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Oswald,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;letter-spacing:.01em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;height:76px;border-bottom:1px solid var(--line)}
+.logo{font-weight:700;font-size:1.5rem;letter-spacing:.2em;text-transform:uppercase}
+.logo span{color:var(--brass)}
+.links{display:flex;gap:30px;color:var(--muted);text-transform:uppercase;font-size:.9rem;letter-spacing:.12em}
+.btn{display:inline-block;background:var(--brass);color:#111;padding:13px 26px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;border:0;cursor:pointer;font-family:inherit;transition:.2s}
+.btn:hover{background:#e0bd77}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hero{min-height:78vh;display:grid;align-items:center;background:
+ radial-gradient(circle at 85% 30%,rgba(201,164,92,.18),transparent 45%),
+ repeating-linear-gradient(135deg,#151412 0 18px,#121110 18px 36px)}
+.hero h1{font-size:clamp(3rem,7.4vw,6rem);line-height:.95;text-transform:uppercase;font-weight:700}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero p{color:var(--muted);max-width:480px;font-size:1.15rem;margin:24px 0 34px;font-family:Georgia,serif;letter-spacing:0}
+.pole{position:relative;width:46px;height:260px;border-radius:24px;background:repeating-linear-gradient(-45deg,#c9a45c 0 16px,#f1ece2 16px 32px,#8a2b2b 32px 48px,#f1ece2 48px 64px);background-size:100% 200%;animation:pole 6s linear infinite;box-shadow:0 0 0 6px #222,0 0 0 8px var(--brass)}
+@keyframes pole{to{background-position:0 -180px}}
+.hero .wrap{width:100%;position:relative;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+section{padding:90px 0}
+h2{font-size:clamp(2rem,4vw,3rem);text-transform:uppercase;margin-bottom:8px}
+.sub{color:var(--muted);font-family:Georgia,serif;margin-bottom:40px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:6px 60px}
+.item{display:flex;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.item h3{font-size:1.2rem;font-weight:600;text-transform:uppercase}
+.item small{display:block;color:var(--muted);font-family:Georgia,serif;font-size:.9rem;letter-spacing:0}
+.item .dots{flex:1}
+.item b{color:var(--brass);font-size:1.25rem}
+.barbers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.barber{background:var(--panel);border:1px solid var(--line);padding:28px;cursor:pointer;transition:.2s;text-align:left;color:inherit;font-family:inherit}
+.barber.on{border-color:var(--brass);box-shadow:inset 0 0 0 1px var(--brass)}
+.av{width:72px;height:72px;border-radius:50%;margin-bottom:16px;display:grid;place-items:center;font-size:1.6rem;font-weight:700;color:#111}
+.barber h3{font-size:1.3rem;text-transform:uppercase}
+.barber p{color:var(--muted);font-family:Georgia,serif;font-size:.92rem}
+.book{margin-top:28px;background:var(--panel);border:1px solid var(--line);padding:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.book select{background:#111;color:var(--ink);border:1px solid var(--line);padding:12px 14px;font-family:inherit;font-size:1rem}
+#msg{width:100%;color:var(--brass);min-height:1.5em}
+.hours{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hours ul{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);text-transform:uppercase}
+.map{aspect-ratio:4/3;background:linear-gradient(#1b1a18,#1b1a18) padding-box,repeating-linear-gradient(0deg,#222 0 1px,transparent 1px 40px),repeating-linear-gradient(90deg,#222 0 1px,transparent 1px 40px);border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);position:relative;background-blend-mode:normal}
+.map:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#242320 0 1px,transparent 1px 44px),repeating-linear-gradient(90deg,#242320 0 1px,transparent 1px 44px)}
+.map span{position:relative;background:var(--brass);color:#111;padding:8px 14px;font-weight:600}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.9rem}
+.concept{display:inline-block;border:1px solid var(--brass);color:var(--brass);font-size:.7rem;padding:3px 10px;margin-left:8px;letter-spacing:.1em}
+@media(max-width:860px){.pole{display:none}.hero .wrap{grid-template-columns:1fr}}
+@media(max-width:860px){.links{display:none}.menu,.hours{grid-template-columns:1fr}.barbers{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap"><nav>
+  <a class="logo" href="#">Filo<span>.</span></a>
+  <div class="links"><a href="#servicios">Servicios</a><a href="#barberos">Barberos</a><a href="#visitanos">Visítanos</a></div>
+  <a class="btn" href="#barberos">Reservar</a>
+</nav></div>
+
+<header class="hero"><div class="wrap">
+  <div>
+  <h1>Corte<br>clásico,<br><em>filo</em> moderno.</h1>
+  <p>Barbería de la vieja escuela con toalla caliente, navaja y una cerveza fría mientras esperas tu turno.</p>
+  <a class="btn" href="#barberos">Agenda tu corte</a> <a class="btn ghost" href="#servicios">Ver precios</a>
+  </div>
+  <div class="pole" aria-hidden="true"></div>
+</div></header>
+
+<main class="wrap">
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <p class="sub">Precios fijos, sin sorpresas.</p>
+    <div class="menu">
+      <div class="item"><div><h3>Corte clásico</h3><small>Tijera y máquina, lavado incluido</small></div><span class="dots"></span><b>$220</b></div>
+      <div class="item"><div><h3>Fade</h3><small>Degradado a navaja</small></div><span class="dots"></span><b>$250</b></div>
+      <div class="item"><div><h3>Barba con toalla caliente</h3><small>Perfilado, aceites y bálsamo</small></div><span class="dots"></span><b>$180</b></div>
+      <div class="item"><div><h3>Afeitado tradicional</h3><small>Navaja libre, espuma y vapor</small></div><span class="dots"></span><b>$200</b></div>
+      <div class="item"><div><h3>Corte + barba</h3><small>El combo de la casa</small></div><span class="dots"></span><b>$380</b></div>
+      <div class="item"><div><h3>Corte infantil</h3><small>Menores de 12 años</small></div><span class="dots"></span><b>$160</b></div>
+    </div>
+  </section>
+
+  <section id="barberos">
+    <h2>Elige a tu barbero</h2>
+    <p class="sub">Toca un barbero, escoge el servicio y la hora.</p>
+    <div class="barbers">
+      <button class="barber" data-n="Beto"><div class="av" style="background:#c9a45c">B</div><h3>Beto</h3><p>Especialista en fades y diseños. 9 años de oficio.</p></button>
+      <button class="barber" data-n="Iván"><div class="av" style="background:#d9cbb0">I</div><h3>Iván</h3><p>Navaja tradicional y barbas largas.</p></button>
+      <button class="barber" data-n="Ramón"><div class="av" style="background:#8a2b2b;color:#f1ece2">R</div><h3>Ramón</h3><p>Cortes clásicos y pompadour.</p></button>
+    </div>
+    <div class="book">
+      <select id="svc"><option>Corte clásico</option><option>Fade</option><option>Barba con toalla caliente</option><option>Corte + barba</option></select>
+      <select id="hora"><option>10:00</option><option>11:00</option><option>12:30</option><option>16:00</option><option>17:30</option><option>19:00</option></select>
+      <button class="btn" id="go">Confirmar</button>
+      <div id="msg"></div>
+    </div>
+  </section>
+
+  <section id="visitanos" class="hours">
+    <div><h2>Visítanos</h2><p class="sub">Hermosillo, Sonora.</p>
+      <ul><li><span>Lunes a viernes</span><span>10:00 – 21:00</span></li><li><span>Sábado</span><span>9:00 – 20:00</span></li><li><span>Domingo</span><span>Cerrado</span></li></ul>
+    </div>
+    <div class="map"><span>📍 Filo Barber Club</span></div>
+  </section>
+</main>
+<footer><div class="wrap">© Filo Barber Club <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+let barber=null;const msg=document.getElementById('msg');
+document.querySelectorAll('.barber').forEach(b=>b.onclick=()=>{document.querySelectorAll('.barber').forEach(x=>x.classList.remove('on'));b.classList.add('on');barber=b.dataset.n;msg.textContent='Barbero: '+barber});
+document.getElementById('go').onclick=()=>{msg.textContent=barber?`Listo: ${document.getElementById('svc').value} con ${barber} a las ${document.getElementById('hora').value}. (Demo)`:'Primero elige a tu barbero.'};
+</script>
+</body>
+</html>

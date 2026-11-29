@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vetra · Clínica Veterinaria</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5fbfa;--ink:#123b3a;--muted:#5d7b79;--teal:#14a39a;--teal-2:#d9f3f0;--sun:#ffc24b;--coral:#ff7a6b;--line:#dcecea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.alert{background:var(--coral);color:#fff;text-align:center;font-weight:800;padding:9px;font-size:.92rem}
+nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{font-weight:900;font-size:1.6rem;display:flex;gap:8px;align-items:center}
+.logo i{font-style:normal;width:38px;height:38px;border-radius:12px;background:var(--teal);display:grid;place-items:center;color:#fff}
+.links{display:flex;gap:26px;font-weight:700;color:var(--muted)}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:13px 24px;border-radius:14px;font-weight:800;border:0;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn.sun{background:var(--sun);color:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:40px 0 80px}
+h1{font-size:clamp(2.5rem,5.5vw,4.2rem);font-weight:900;line-height:1.05}
+h1 span{color:var(--teal)}
+.hero p{color:var(--muted);font-size:1.12rem;margin:18px 0 28px;max-width:470px}
+.pets{aspect-ratio:1.1;background:var(--teal-2);border-radius:40px;position:relative;display:grid;place-items:center;font-size:8rem}
+.pets .tag{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;font-size:.9rem;font-weight:800;box-shadow:0 10px 26px rgba(18,59,58,.1)}
+.pets .a{top:10%;left:-4%}.pets .b{bottom:10%;right:-4%}
+.pets small{display:block;color:var(--muted);font-weight:600}
+section{padding:80px 0}
+h2{font-size:clamp(2rem,4vw,2.8rem);font-weight:900;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:30px}
+.svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:#fff;border:2px solid var(--line);border-radius:22px;padding:26px}
+.svc .ic{font-size:2rem;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;margin-bottom:12px}
+.svc h3{font-size:1.15rem;font-weight:800}
+.svc p{color:var(--muted);font-size:.95rem}
+.calc{background:var(--ink);color:#fff;border-radius:30px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.calc p{color:#b9d6d3}
+.calc label{display:block;font-weight:800;margin:14px 0 6px}
+.seg{display:flex;gap:8px}
+.seg button{flex:1;background:rgba(255,255,255,.08);border:2px solid transparent;color:#fff;border-radius:14px;padding:12px;font-family:inherit;font-weight:800;cursor:pointer;font-size:1rem}
+.seg button.on{border-color:var(--sun)}
+.calc input{width:100%;padding:12px 14px;border-radius:14px;border:0;font-family:inherit;font-size:1rem}
+#plan{list-style:none;margin-top:6px}
+#plan li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+#plan b{color:var(--sun)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.doc{background:#fff;border-radius:22px;padding:24px;display:flex;gap:16px;align-items:center;border:2px solid var(--line)}
+.doc .av{width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:900;font-size:1.3rem;color:#fff}
+.doc small{color:var(--muted)}
+footer{padding:30px 0;border-top:2px solid var(--line);color:var(--muted);font-size:.9rem}
+.concept{display:inline-block;background:var(--ink);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:999px;margin-left:8px}
+@media(max-width:900px){.links{display:none}.hero,.calc{grid-template-columns:1fr}.svcs,.team{grid-template-columns:1fr}.pets .a{left:4%}.pets .b{right:4%}}
+.wrap.hero{padding-left:20px;padding-right:20px}
+</style>
+</head>
+<body>
+<div class="alert">🚑 Urgencias 24 horas · Llama antes de venir y te esperamos listos</div>
+<div class="wrap"><nav>
+  <a class="logo" href="#"><i>🐾</i>Vetra</a>
+  <div class="links"><a href="#servicios">Servicios</a><a href="#vacunas">Plan de vacunas</a><a href="#equipo">Equipo</a></div>
+  <a class="btn" href="#vacunas">Agendar cita</a>
+</nav></div>
+
+<header class="wrap hero">
+  <div>
+    <h1>Cuidamos a tu mejor <span>amigo</span> como tú lo harías.</h1>
+    <p>Consultas, vacunas, cirugía y estética para perros y gatos, con médicos que se toman el tiempo de explicarte todo.</p>
+    <a class="btn" href="#vacunas">Agendar cita</a> <a class="btn sun" href="#servicios">Ver servicios</a>
+  </div>
+  <div class="pets" aria-hidden="true">🐶🐱
+    <div class="tag a">Vacuna de refuerzo<small>Mañana · 10:00</small></div>
+    <div class="tag b">Baño y corte<small>Listo para recoger</small></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <p class="sub">Todo en un mismo lugar.</p>
+    <div class="svcs">
+      <div class="svc"><div class="ic" style="background:#d9f3f0">🩺</div><h3>Consulta general</h3><p>Revisión completa y plan de salud por edad.</p></div>
+      <div class="svc"><div class="ic" style="background:#fff1d1">💉</div><h3>Vacunas y desparasitación</h3><p>Cartilla digital con recordatorios.</p></div>
+      <div class="svc"><div class="ic" style="background:#ffe4e0">🏥</div><h3>Cirugía</h3><p>Esterilización y cirugía de tejidos blandos.</p></div>
+      <div class="svc"><div class="ic" style="background:#e8e6fb">🦷</div><h3>Odontología</h3><p>Limpieza dental con anestesia segura.</p></div>
+      <div class="svc"><div class="ic" style="background:#e2f2df">✂️</div><h3>Estética</h3><p>Baño, corte y spa para perros y gatos.</p></div>
+      <div class="svc"><div class="ic" style="background:#dff0fb">🔬</div><h3>Laboratorio</h3><p>Análisis y resultados el mismo día.</p></div>
+    </div>
+  </section>
+
+  <section id="vacunas">
+    <div class="calc">
+      <div>
+        <h2>Calcula su plan de vacunas</h2>
+        <p>Elige la especie y la fecha de nacimiento. Te mostramos las próximas vacunas recomendadas como guía; el plan final lo define el médico en consulta.</p>
+        <label>Especie</label>
+        <div class="seg"><button class="on" data-s="perro">🐶 Perro</button><button data-s="gato">🐱 Gato</button></div>
+        <label for="nac">Fecha de nacimiento</label><input id="nac" type="date">
+      </div>
+      <div><ul id="plan"><li><span>Elige una fecha de nacimiento para ver el plan.</span></li></ul></div>
+    </div>
+  </section>
+
+  <section id="equipo">
+    <h2>Nuestro equipo</h2>
+    <p class="sub">Médicos veterinarios con cédula profesional.</p>
+    <div class="team">
+      <div class="doc"><div class="av" style="background:#14a39a">AL</div><div><b>MVZ Andrea L.</b><br><small>Medicina interna</small></div></div>
+      <div class="doc"><div class="av" style="background:#ff7a6b">JR</div><div><b>MVZ Jorge R.</b><br><small>Cirugía</small></div></div>
+      <div class="doc"><div class="av" style="background:#e0a52f">SM</div><div><b>MVZ Sofía M.</b><br><small>Felinos</small></div></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© Vetra Clínica Veterinaria <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+let sp='perro';const plans={perro:[[6,'Parvovirus'],[8,'Quíntuple'],[12,'Séxtuple'],[16,'Rabia'],[52,'Refuerzo anual']],gato:[[8,'Triple felina'],[12,'Refuerzo triple felina'],[16,'Rabia'],[52,'Refuerzo anual']]};
+const nac=document.getElementById('nac'),plan=document.getElementById('plan');
+function upd(){if(!nac.value)return;const b=new Date(nac.value+'T12:00');
+ plan.innerHTML=plans[sp].map(([w,n])=>{const d=new Date(b);d.setDate(d.getDate()+w*7);return `<li><span>${n} <small>(semana ${w})</small></span><b>${d.toLocaleDateString('es-MX',{day:'numeric',month:'short',year:'numeric'})}</b></li>`}).join('')}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.seg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');sp=b.dataset.s;upd()});
+nac.oninput=upd;
+</script>
+</body>
+</html>

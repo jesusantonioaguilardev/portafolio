@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merengue · Pastelería</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8ef;--ink:#4a2c22;--muted:#8b6b5e;--pink:#f48fb1;--cream:#ffe9cc;--choco:#6b3f2f;--mint:#b8e3d3;--line:#f1dcc4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Fredoka,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;height:78px}
+.logo{font-weight:700;font-size:1.7rem;color:var(--choco)}
+.logo span{color:var(--pink)}
+.links{display:flex;gap:26px;color:var(--muted);font-weight:500}
+.btn{display:inline-block;background:var(--choco);color:#fff;padding:13px 24px;border-radius:16px;font-weight:600;border:0;cursor:pointer;font-family:inherit;font-size:1rem;box-shadow:0 5px 0 #4a2c22}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #4a2c22}
+.btn.pink{background:var(--pink);box-shadow:0 5px 0 #d36d92}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:30px 0 70px}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;font-weight:700;color:var(--choco)}
+h1 span{color:var(--pink)}
+.hero p{color:var(--muted);font-size:1.15rem;margin:20px 0 28px;max-width:470px}
+.cake{position:relative;aspect-ratio:1;display:grid;place-items:end center;padding-bottom:8%}
+.plate{position:absolute;bottom:6%;width:80%;height:9%;border-radius:50%;background:#fff;box-shadow:0 8px 20px rgba(74,44,34,.12)}
+.tier{border-radius:18px 18px 10px 10px;position:relative;margin:0 auto}
+.t1{width:46%;height:22%;background:var(--pink)}
+.t2{width:62%;height:24%;background:var(--cream)}
+.t3{width:76%;height:26%;background:var(--choco)}
+.tier:before{content:"";position:absolute;left:0;right:0;top:-6px;height:16px;border-radius:12px;background:#fff;opacity:.9}
+.cake .stack{width:100%;height:80%;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:1}
+.cherry{width:26px;height:26px;border-radius:50%;background:#d6344a;margin:0 auto -4px;position:relative;z-index:2}
+section{padding:80px 0}
+h2{font-size:clamp(2rem,4vw,3rem);color:var(--choco);margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:30px}
+.builder{background:#fff;border:2px solid var(--line);border-radius:28px;padding:34px;display:grid;grid-template-columns:1fr 320px;gap:34px}
+.opt h3{font-size:1.05rem;margin:18px 0 10px}
+.opt h3:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 16px;cursor:pointer;font-family:inherit;font-weight:500;color:var(--ink);font-size:.95rem}
+.chip.on{border-color:var(--pink);background:#ffe3ee}
+.ticket{background:var(--cream);border-radius:22px;padding:26px;align-self:start}
+.ticket li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:2px dotted #e8c99f;list-style:none}
+.ticket .tot{font-size:2.2rem;font-weight:700;color:var(--choco);margin:14px 0}
+#msg{color:#3d8a6d;font-weight:600;min-height:1.4em;margin-top:10px}
+.best{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px;text-align:center}
+.card .em{font-size:3.4rem;width:110px;height:110px;border-radius:50%;display:grid;place-items:center;margin:0 auto 12px}
+.card h3{font-size:1.15rem}
+.card b{color:var(--pink)}
+footer{padding:30px 0;color:var(--muted);border-top:2px dashed var(--line);font-size:.9rem}
+.concept{display:inline-block;background:var(--choco);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:999px;margin-left:8px}
+@media(max-width:900px){.links{display:none}.hero,.builder{grid-template-columns:1fr}.best{grid-template-columns:1fr 1fr}}
+.wrap.hero{padding-left:20px;padding-right:20px}
+</style>
+</head>
+<body>
+<div class="wrap"><nav>
+  <a class="logo" href="#">Merengue<span>.</span></a>
+  <div class="links"><a href="#arma">Arma tu pastel</a><a href="#favoritos">Favoritos</a></div>
+  <a class="btn pink" href="#arma">Cotizar</a>
+</nav></div>
+
+<header class="wrap hero">
+  <div>
+    <h1>Pasteles que hacen <span>la fiesta</span>.</h1>
+    <p>Repostería artesanal con ingredientes de verdad. Arma tu pastel en línea y conoce el precio al instante.</p>
+    <a class="btn" href="#arma">Arma tu pastel</a>
+  </div>
+  <div class="cake" aria-hidden="true"><div class="plate"></div><div class="stack"><div class="cherry"></div><div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div></div></div>
+</header>
+
+<main class="wrap">
+  <section id="arma">
+    <h2>Arma tu pastel</h2>
+    <p class="sub">Elige tamaño, sabor, relleno y decoración. El precio se calcula solo.</p>
+    <div class="builder">
+      <div class="opt" id="opts"></div>
+      <div class="ticket">
+        <ul id="lines"></ul>
+        <div class="tot" id="tot">$0</div>
+        <button class="btn" id="go" style="width:100%">Apartar fecha</button>
+        <div id="msg"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="favoritos">
+    <h2>Favoritos de la casa</h2>
+    <p class="sub">Los que más piden nuestros clientes.</p>
+    <div class="best">
+      <div class="card"><div class="em" style="background:#ffe3ee">🍓</div><h3>Tres leches de fresa</h3><b>desde $420</b></div>
+      <div class="card"><div class="em" style="background:#f3e1d6">🍫</div><h3>Chocolate belga</h3><b>desde $480</b></div>
+      <div class="card"><div class="em" style="background:#e3f4ec">🥕</div><h3>Zanahoria y nuez</h3><b>desde $450</b></div>
+      <div class="card"><div class="em" style="background:#fff1c9">🍋</div><h3>Pay de limón</h3><b>desde $320</b></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© Merengue Pastelería <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+const groups={Tamaño:[['Chico · 10 personas',380],['Mediano · 20 personas',620],['Grande · 35 personas',940]],
+Sabor:[['Vainilla',0],['Chocolate',40],['Red velvet',70],['Zanahoria',60]],
+Relleno:[['Sin relleno',0],['Fresa',50],['Cajeta',50],['Nutella',90]],
+Decoración:[['Sencilla',0],['Flores naturales',150],['Personaje en fondant',280]]};
+const sel={};const opts=document.getElementById('opts');
+Object.entries(groups).forEach(([g,list])=>{sel[g]=list[0];const h=document.createElement('h3');h.textContent=g;opts.appendChild(h);
+ const c=document.createElement('div');c.className='chips';list.forEach(o=>{const b=document.createElement('button');b.className='chip';b.textContent=o[1]?`${o[0]} +$${o[1]}`:o[0];
+ if(o===list[0])b.classList.add('on');b.onclick=()=>{c.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');sel[g]=o;upd()};c.appendChild(b)});opts.appendChild(c)});
+function upd(){document.getElementById('lines').innerHTML=Object.entries(sel).map(([g,o])=>`<li><span>${o[0]}</span><b>$${o[1]}</b></li>`).join('');
+ document.getElementById('tot').textContent='$'+Object.values(sel).reduce((a,o)=>a+o[1],0).toLocaleString('es-MX')}
+upd();document.getElementById('go').onclick=()=>{document.getElementById('msg').textContent='Listo, te contactaríamos para confirmar la fecha. (Demo)'};
+</script>
+</body>
+</html>

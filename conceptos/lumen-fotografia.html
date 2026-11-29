@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen · Estudio de Fotografía</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ee;--ink:#121212;--muted:#6f6b64;--line:#dcd8d0;--acc:#e8572a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{font-family:Syne,sans-serif;font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
+.logo:after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--acc);margin-left:4px}
+.links{display:flex;gap:28px;font-size:.92rem;color:var(--muted)}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:13px 24px;border-radius:999px;font-weight:500;border:0;cursor:pointer;font-family:inherit;font-size:.95rem}
+.hero{padding:50px 0 60px}
+.hero h1{font-family:Syne,sans-serif;font-size:clamp(3rem,11vw,9.5rem);line-height:.9;font-weight:800;letter-spacing:-.05em}
+.hero h1 span{color:var(--acc)}
+.hrow{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:24px}
+.hrow p{max-width:430px;color:var(--muted);font-size:1.08rem}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 22px}
+.f{background:none;border:1px solid var(--line);padding:8px 16px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.9rem;color:var(--muted)}
+.f.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.gal{columns:3;column-gap:14px}
+.ph{break-inside:avoid;margin-bottom:14px;border-radius:6px;cursor:zoom-in;position:relative;overflow:hidden;transition:transform .3s}
+.ph:hover{transform:scale(.985)}
+.ph span{position:absolute;left:12px;bottom:10px;color:#fff;font-size:.8rem;font-weight:500;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.box{position:fixed;inset:0;background:rgba(10,10,10,.92);display:none;place-items:center;z-index:9;padding:24px}
+.box.on{display:grid}
+.box .big{width:min(900px,92vw);aspect-ratio:3/2;border-radius:6px}
+.box p{color:#fff;margin-top:14px;text-align:center}
+.box button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:2rem;cursor:pointer}
+section{padding:90px 0}
+h2{font-family:Syne,sans-serif;font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;letter-spacing:-.03em;margin-bottom:30px}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.pack{padding:30px 26px 30px 0;border-right:1px solid var(--line)}
+.pack+.pack{padding-left:26px}
+.pack:last-child{border-right:0}
+.pack small{color:var(--acc);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.75rem}
+.pack h3{font-family:Syne,sans-serif;font-size:1.6rem;margin:6px 0}
+.pack b{font-size:1.5rem}
+.pack ul{list-style:none;margin:16px 0;color:var(--muted)}
+.pack li{padding:5px 0;border-bottom:1px solid var(--line)}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+.concept{display:inline-block;background:var(--acc);color:#fff;font-size:.7rem;padding:3px 10px;border-radius:999px;margin-left:8px}
+@media(max-width:900px){.links{display:none}.gal{columns:2}.packs{grid-template-columns:1fr}.pack,.pack+.pack{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}}
+.wrap.hero{padding-left:20px;padding-right:20px}
+</style>
+</head>
+<body>
+<div class="wrap"><nav>
+  <a class="logo" href="#">lumen</a>
+  <div class="links"><a href="#trabajo">Trabajo</a><a href="#paquetes">Paquetes</a></div>
+  <a class="btn" href="#paquetes">Reservar sesión</a>
+</nav></div>
+
+<header class="wrap hero">
+  <h1>Luz que<br>cuenta <span>historias</span>.</h1>
+  <div class="hrow"><p>Estudio de fotografía para bodas, retratos, productos y marcas. Toca cualquier foto para verla en grande.</p><a class="btn" href="#trabajo">Ver portafolio ↓</a></div>
+</header>
+
+<main class="wrap">
+  <section id="trabajo" style="padding-top:20px">
+    <div class="filters" id="filters"></div>
+    <div class="gal" id="gal"></div>
+  </section>
+
+  <section id="paquetes">
+    <h2>Paquetes</h2>
+    <div class="packs">
+      <div class="pack"><small>Retrato</small><h3>Sesión estudio</h3><b>$1,800</b><ul><li>1 hora en estudio</li><li>15 fotos editadas</li><li>Galería en línea</li></ul><a class="btn" href="#">Reservar</a></div>
+      <div class="pack"><small>Marcas</small><h3>Producto</h3><b>$3,500</b><ul><li>Hasta 20 productos</li><li>Fondo blanco y ambientadas</li><li>Listas para tienda en línea</li></ul><a class="btn" href="#">Cotizar</a></div>
+      <div class="pack"><small>Eventos</small><h3>Boda completa</h3><b>$18,000</b><ul><li>10 horas de cobertura</li><li>2 fotógrafos</li><li>Libro impreso de 40 páginas</li></ul><a class="btn" href="#">Cotizar</a></div>
+    </div>
+  </section>
+</main>
+<div class="box" id="box"><button aria-label="Cerrar" id="x">×</button><div><div class="big" id="big"></div><p id="cap"></p></div></div>
+<footer><div class="wrap">© Lumen Estudio <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+const photos=[['Bodas','Atardecer en el jardín','linear-gradient(160deg,#f6c28b,#c4553a 55%,#3a2430)',1.3],['Retrato','Retrato en clave baja','radial-gradient(circle at 40% 35%,#d9c2ad,#3a3330 60%,#121212)',1.4],['Producto','Café de especialidad','linear-gradient(135deg,#e9e1d4,#b08a63)',1],['Bodas','Primer baile','radial-gradient(circle at 50% 30%,#fff2d0,#e3a85c 40%,#2b2320)',0.8],['Marcas','Equipo de trabajo','linear-gradient(120deg,#cfd8dc,#607d8b)',0.75],['Retrato','Luz de ventana','linear-gradient(90deg,#f4efe6 35%,#a7a199)',1.25],['Producto','Joyería sobre piedra','radial-gradient(circle at 60% 40%,#f5f5f5,#9e9e9e 50%,#2a2a2a)',1],['Bodas','Detalles','linear-gradient(200deg,#f3e3e1,#c98d8b)',1.2],['Marcas','Interior de restaurante','linear-gradient(160deg,#5d4037,#d7a86e)',0.8]];
+const gal=document.getElementById('gal'),fl=document.getElementById('filters'),box=document.getElementById('box');
+function render(f){document.querySelectorAll('.f').forEach(b=>b.classList.toggle('on',b.textContent===f));
+ gal.innerHTML=photos.filter(p=>f==='Todo'||p[0]===f).map((p,i)=>`<div class="ph" data-i="${photos.indexOf(p)}" style="background:${p[2]};aspect-ratio:1/${p[3]}"><span>${p[1]}</span></div>`).join('');
+ gal.querySelectorAll('.ph').forEach(d=>d.onclick=()=>{const p=photos[d.dataset.i];document.getElementById('big').style.background=p[2];document.getElementById('cap').textContent=p[0]+' · '+p[1];box.classList.add('on')})}
+['Todo','Bodas','Retrato','Producto','Marcas'].forEach(f=>{const b=document.createElement('button');b.className='f';b.textContent=f;b.onclick=()=>render(f);fl.appendChild(b)});render('Todo');
+document.getElementById('x').onclick=()=>box.classList.remove('on');box.onclick=e=>{if(e.target===box)box.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')box.classList.remove('on')});
+</script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Torque · Servicio Automotriz</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0f2;--ink:#16191d;--muted:#5f6670;--yellow:#ffc400;--steel:#2a3038;--line:#d5d9de}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Barlow,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.cond{font-family:"Barlow Condensed",Barlow,sans-serif;text-transform:uppercase}
+header{background:var(--steel);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.8rem;letter-spacing:.04em}
+.logo span{background:var(--yellow);color:var(--ink);padding:0 6px;margin-left:4px}
+.links{display:flex;gap:26px;font-weight:600;color:#c4cad2}
+.btn{display:inline-block;background:var(--yellow);color:var(--ink);padding:14px 24px;font-weight:800;border:0;cursor:pointer;font-family:inherit;font-size:1rem;text-transform:uppercase;letter-spacing:.04em;clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%)}
+.btn.dark{background:var(--ink);color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:50px 0 80px}
+.hero h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(3rem,8vw,6rem);line-height:.92;font-weight:800;text-transform:uppercase}
+.hero h1 span{color:var(--yellow)}
+.hero p{color:#c4cad2;font-size:1.12rem;margin:20px 0 28px;max-width:480px}
+.gauge{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#1d2228 55%,#2f363f 56%,#2f363f 62%,#1d2228 63%);position:relative;border:10px solid #3a424c;width:100%;max-width:400px;margin-left:auto}
+.gauge .ticks{position:absolute;inset:8%;border-radius:50%;background:conic-gradient(from 225deg,var(--yellow) 0 30deg,transparent 30deg 270deg,#e5484d 270deg 270deg);-webkit-mask:radial-gradient(circle,transparent 62%,#000 63%);mask:radial-gradient(circle,transparent 62%,#000 63%);opacity:.9}
+.needle{position:absolute;left:50%;top:50%;width:42%;height:6px;background:var(--yellow);transform-origin:0 50%;border-radius:3px;animation:rev 4s ease-in-out infinite}
+@keyframes rev{0%,100%{transform:rotate(140deg)}50%{transform:rotate(330deg)}}
+.gauge .hub{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px;border-radius:50%;background:var(--yellow)}
+.gauge .lbl{position:absolute;bottom:22%;width:100%;text-align:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.4rem;color:#c4cad2}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);background:var(--yellow);font-weight:700}
+.trust div{padding:18px;text-align:center;border-right:2px solid rgba(0,0,0,.1)}
+section{padding:80px 0}
+h2{font-family:"Barlow Condensed",sans-serif;font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;text-transform:uppercase;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:30px}
+.quote{display:grid;grid-template-columns:1fr 340px;gap:30px}
+.svcs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.svc{display:flex;gap:14px;align-items:flex-start;background:#fff;border:2px solid var(--line);padding:18px;cursor:pointer;text-align:left;font-family:inherit;color:inherit;font-size:1rem}
+.svc.on{border-color:var(--ink);box-shadow:inset 6px 0 0 var(--yellow)}
+.svc .ic{font-size:1.6rem}
+.svc b{display:block}
+.svc small{color:var(--muted)}
+.ticket{background:var(--steel);color:#fff;padding:28px;align-self:start;position:sticky;top:20px}
+.ticket li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #3a424c;list-style:none;font-size:.95rem}
+.ticket .tot{font-family:"Barlow Condensed",sans-serif;font-size:3rem;font-weight:800;color:var(--yellow);margin:14px 0 2px}
+.ticket select{width:100%;padding:12px;margin:14px 0;font-family:inherit;font-size:1rem}
+#msg{color:var(--yellow);min-height:1.4em;margin-top:10px;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{background:#fff;border-top:5px solid var(--yellow);padding:22px}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:2.2rem;color:var(--line)}
+.step h3{font-size:1.1rem}
+.step p{color:var(--muted);font-size:.93rem}
+footer{background:var(--ink);color:#9aa2ac;padding:30px 0;font-size:.9rem}
+.concept{display:inline-block;background:var(--yellow);color:var(--ink);font-size:.7rem;font-weight:800;padding:3px 10px;margin-left:8px}
+@media(max-width:900px){.links{display:none}.hero,.quote{grid-template-columns:1fr}.gauge{margin:0 auto;max-width:300px}.svcs{grid-template-columns:1fr}.trust,.steps{grid-template-columns:1fr 1fr}}
+.wrap.hero{padding-left:20px;padding-right:20px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav>
+    <a class="logo" href="#">TORQUE<span>MX</span></a>
+    <div class="links"><a href="#cotiza">Cotiza</a><a href="#proceso">Cómo trabajamos</a></div>
+    <a class="btn" href="#cotiza">Cotizar</a>
+  </nav></div>
+  <div class="wrap hero">
+    <div>
+      <h1>Tu auto en manos <span>expertas</span>.</h1>
+      <p>Mecánica general, frenos, suspensión y diagnóstico por computadora. Te mandamos fotos y el presupuesto antes de tocar una sola pieza.</p>
+      <a class="btn" href="#cotiza">Cotiza tu servicio</a>
+    </div>
+    <div class="gauge" aria-hidden="true"><div class="ticks"></div><div class="needle"></div><div class="hub"></div><div class="lbl">RPM ×1000</div></div>
+  </div>
+</header>
+<div class="trust"><div>Garantía de 6 meses</div><div>Refacciones originales</div><div>Diagnóstico con escáner</div><div>Fotos del avance</div></div>
+
+<main class="wrap">
+  <section id="cotiza">
+    <h2>Arma tu presupuesto</h2>
+    <p class="sub">Selecciona los servicios. Precios de referencia; el diagnóstico confirma el costo final.</p>
+    <div class="quote">
+      <div class="svcs" id="svcs"></div>
+      <div class="ticket">
+        <b class="cond" style="font-size:1.3rem">Tu presupuesto</b>
+        <select id="tipo"><option value="1">Auto compacto</option><option value="1.2">Sedán / SUV mediana</option><option value="1.45">Pick-up / SUV grande</option></select>
+        <ul id="lines"><li><span>Elige al menos un servicio</span></li></ul>
+        <div class="tot" id="tot">$0</div>
+        <small style="color:#9aa2ac">Precio aproximado con mano de obra.</small>
+        <button class="btn" id="go" style="width:100%;margin-top:18px">Agendar cita</button>
+        <div id="msg"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proceso">
+    <h2>Cómo trabajamos</h2>
+    <p class="sub">Sin sorpresas en la cuenta.</p>
+    <div class="steps">
+      <div class="step"><h3>Recepción</h3><p>Revisamos tu auto contigo y anotamos lo que notas.</p></div>
+      <div class="step"><h3>Diagnóstico</h3><p>Escáner y revisión física con fotos.</p></div>
+      <div class="step"><h3>Autorización</h3><p>Te mandamos el presupuesto por WhatsApp.</p></div>
+      <div class="step"><h3>Entrega</h3><p>Prueba de manejo y piezas cambiadas en tu mano.</p></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© Torque Servicio Automotriz <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+const S=[['🛢️','Cambio de aceite y filtro','Aceite sintético',850],['🛑','Frenos delanteros','Balatas y rectificado',1400],['🔧','Afinación mayor','Bujías, filtros y limpieza',1900],['❄️','Carga de aire acondicionado','Revisión de fugas',950],['🛞','Alineación y balanceo','4 ruedas',600],['💻','Diagnóstico por escáner','Lectura de códigos',400]];
+const sel=new Set(),box=document.getElementById('svcs');
+S.forEach((s,i)=>{const b=document.createElement('button');b.className='svc';b.innerHTML=`<span class="ic">${s[0]}</span><span><b>${s[1]}</b><small>${s[2]} · desde $${s[3]}</small></span>`;
+ b.onclick=()=>{sel.has(i)?sel.delete(i):sel.add(i);b.classList.toggle('on');upd()};box.appendChild(b)});
+const tipo=document.getElementById('tipo');tipo.onchange=upd;
+function upd(){const f=+tipo.value;const items=[...sel].map(i=>[S[i][1],Math.round(S[i][3]*f/10)*10]);
+ document.getElementById('lines').innerHTML=items.length?items.map(([n,p])=>`<li><span>${n}</span><b>$${p.toLocaleString('es-MX')}</b></li>`).join(''):'<li><span>Elige al menos un servicio</span></li>';
+ document.getElementById('tot').textContent='$'+items.reduce((a,x)=>a+x[1],0).toLocaleString('es-MX')}
+document.getElementById('go').onclick=()=>{document.getElementById('msg').textContent=sel.size?'Te contactaríamos por WhatsApp para agendar. (Demo)':'Elige al menos un servicio.'};
+</script>
+</body>
+</html>

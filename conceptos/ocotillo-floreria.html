@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ocotillo · Florería</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f2;--ink:#3a2a2f;--muted:#86737a;--rose:#d9798a;--sage:#8aa38b;--card:#fff;--line:#eddcd6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Karla,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:700;font-style:italic}
+.links{display:flex;gap:28px;color:var(--muted)}
+.cart{background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font-weight:600;font-size:.9rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:40px 0 80px}
+h1{font-family:"Cormorant Garamond",serif;font-size:clamp(2.8rem,6vw,4.8rem);line-height:1;font-weight:500}
+h1 em{color:var(--rose)}
+.hero p{color:var(--muted);font-size:1.1rem;margin:22px 0 30px;max-width:440px}
+.btn{display:inline-block;background:var(--rose);color:#fff;padding:14px 26px;border-radius:999px;font-weight:600;border:0;cursor:pointer;font-family:inherit;font-size:.95rem}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.bouquet{aspect-ratio:1;border-radius:50% 50% 46% 54%/55% 50% 50% 45%;background:radial-gradient(circle at 50% 40%,#fde4e4,#f6cfd2 60%,#efc0c6);display:grid;place-items:center;position:relative}
+.bouquet svg{width:78%}
+.badge{position:absolute;bottom:8%;left:2%;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 10px 30px rgba(58,42,47,.12);font-size:.88rem}
+.badge b{display:block}
+section{padding:80px 0}
+h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2.2rem,4vw,3.2rem);font-weight:500;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:30px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.f{background:var(--card);border:1px solid var(--line);color:var(--ink);padding:9px 18px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:600}
+.f.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.p{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.ph{aspect-ratio:1;display:grid;place-items:center;font-size:4rem}
+.p .b{padding:16px 18px}
+.p h3{font-family:"Cormorant Garamond",serif;font-size:1.4rem;font-weight:700}
+.p .row{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.p .row b{font-size:1.05rem}
+.add{background:var(--sage);color:#fff;border:0;border-radius:999px;padding:7px 14px;cursor:pointer;font-family:inherit;font-weight:600}
+.order{background:#fff;border:1px solid var(--line);border-radius:26px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.order label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px}
+.order input,.order select,.order textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:1rem;background:var(--bg)}
+#summary{list-style:none;margin:10px 0 16px}
+#summary li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line)}
+#total{font-family:"Cormorant Garamond",serif;font-size:2rem;font-weight:700}
+#msg{color:var(--sage);font-weight:600;margin-top:10px;min-height:1.4em}
+footer{padding:30px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+.concept{display:inline-block;background:var(--ink);color:#fff;font-size:.7rem;padding:3px 10px;border-radius:999px;margin-left:8px;letter-spacing:.05em}
+@media(max-width:900px){.links{display:none}.hero,.order{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}}
+.wrap.hero{padding-left:20px;padding-right:20px}
+</style>
+</head>
+<body>
+<div class="wrap"><nav>
+  <a class="logo" href="#">Ocotillo</a>
+  <div class="links"><a href="#catalogo">Catálogo</a><a href="#pedido">Pedido</a></div>
+  <a class="cart" href="#pedido">🛒 <span id="count">0</span></a>
+</nav></div>
+
+<header class="wrap hero">
+  <div>
+    <h1>Flores que dicen <em>lo que sientes</em>.</h1>
+    <p>Arreglos frescos hechos el mismo día, con flor de temporada y entrega a domicilio en toda la ciudad.</p>
+    <a class="btn" href="#catalogo">Ver arreglos</a> <a class="btn alt" href="#pedido">Pedido especial</a>
+  </div>
+  <div class="bouquet" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><g stroke="#8aa38b" stroke-width="3" fill="none"><path d="M100 190 C98 150 70 120 60 90"/><path d="M100 190 C102 140 120 115 140 88"/><path d="M100 190 V80"/></g>
+    <g fill="#d9798a"><circle cx="60" cy="80" r="22"/><circle cx="140" cy="78" r="22"/></g><circle cx="100" cy="62" r="26" fill="#f2a5b0"/>
+    <g fill="#fff" opacity=".6"><circle cx="60" cy="80" r="8"/><circle cx="140" cy="78" r="8"/><circle cx="100" cy="62" r="9"/></g>
+    <g fill="#8aa38b"><ellipse cx="78" cy="130" rx="16" ry="6" transform="rotate(-30 78 130)"/><ellipse cx="122" cy="128" rx="16" ry="6" transform="rotate(30 122 128)"/></g></svg>
+    <div class="badge"><b>Entrega hoy</b>Pide antes de las 2:00 p.m.</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="catalogo">
+    <h2>Catálogo</h2>
+    <p class="sub">Filtra por ocasión y agrega al pedido.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="pedido">
+    <div class="order">
+      <div>
+        <h2>Tu pedido</h2>
+        <ul id="summary"><li><span class="sub">Aún no agregas arreglos.</span></li></ul>
+        <div>Total: <span id="total">$0</span></div>
+      </div>
+      <div>
+        <label for="para">¿Para quién es?</label><input id="para" placeholder="Nombre de quien recibe">
+        <label for="fecha">Fecha de entrega</label><input id="fecha" type="date">
+        <label for="nota">Mensaje para la tarjeta</label><textarea id="nota" rows="3" placeholder="Escribe tu dedicatoria"></textarea>
+        <button class="btn" id="send" style="margin-top:16px;width:100%">Enviar pedido por WhatsApp</button>
+        <div id="msg"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© Ocotillo Florería <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+const items=[['Amanecer','Cumpleaños','🌻',650,'#fff1c9'],['Rosa eterna','Amor','🌹',890,'#fbd3d8'],['Jardín blanco','Condolencias','🤍',980,'#eef0ea'],['Tulipanes','Amor','🌷',760,'#fde0e6'],['Desierto en flor','Cumpleaños','🌵',540,'#e3ecdd'],['Gracias mamá','Aniversario','💐',820,'#f8e1ef'],['Bienvenido bebé','Nacimiento','🧸',700,'#dfeefa'],['Orquídea','Aniversario','🪻',1150,'#ece3f5']];
+const filters=['Todos',...new Set(items.map(i=>i[1]))];let cart=[];
+const grid=document.getElementById('grid'),fl=document.getElementById('filters');
+function render(f){document.querySelectorAll('.f').forEach(b=>b.classList.toggle('on',b.textContent===f));
+ grid.innerHTML=items.filter(i=>f==='Todos'||i[1]===f).map(i=>`<div class="p"><div class="ph" style="background:${i[4]}">${i[2]}</div><div class="b"><h3>${i[0]}</h3><small class="sub">${i[1]}</small><div class="row"><b>$${i[3]}</b><button class="add" data-n="${i[0]}">Agregar</button></div></div></div>`).join('');
+ grid.querySelectorAll('.add').forEach(b=>b.onclick=()=>{cart.push(items.find(i=>i[0]===b.dataset.n));upd()})}
+function upd(){document.getElementById('count').textContent=cart.length;
+ document.getElementById('summary').innerHTML=cart.map(i=>`<li><span>${i[2]} ${i[0]}</span><b>$${i[3]}</b></li>`).join('');
+ document.getElementById('total').textContent='$'+cart.reduce((a,i)=>a+i[3],0).toLocaleString('es-MX')}
+filters.forEach(f=>{const b=document.createElement('button');b.className='f';b.textContent=f;b.onclick=()=>render(f);fl.appendChild(b)});render('Todos');
+document.getElementById('send').onclick=()=>{document.getElementById('msg').textContent=cart.length?'Se abriría WhatsApp con tu pedido listo. (Demo)':'Agrega al menos un arreglo.'};
+</script>
+</body>
+</html>

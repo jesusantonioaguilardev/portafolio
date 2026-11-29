@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Saguaro · Jardín de Eventos</title>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e8;--ink:#2f3327;--muted:#7b7c6c;--olive:#5e6b45;--gold:#b08a4a;--line:#e3dac9;--night:#1f241b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Jost,system-ui,sans-serif;font-weight:300;background:var(--bg);color:var(--ink);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.it{font-family:Italiana,Georgia,serif;font-weight:400}
+nav{position:absolute;left:0;right:0;top:0;z-index:2;color:#f6f1e8}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:84px}
+.logo{font-family:Italiana,serif;font-size:1.7rem;letter-spacing:.06em}
+.links{display:flex;gap:30px;font-size:.88rem;letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-block;border:1px solid currentColor;padding:13px 28px;letter-spacing:.18em;text-transform:uppercase;font-size:.82rem;font-family:inherit;background:none;color:inherit;cursor:pointer;font-weight:500}
+.btn.fill{background:var(--olive);color:#fff;border-color:var(--olive)}
+.hero{min-height:92vh;background:
+ linear-gradient(180deg,rgba(31,36,27,.35),rgba(31,36,27,.75)),
+ radial-gradient(ellipse at 50% 120%,#d9a865 0%,#8d6a3d 25%,#3b4230 55%,#1f241b 80%);
+ color:#f6f1e8;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden}
+.hero h1{font-family:Italiana,serif;font-size:clamp(3rem,9vw,7rem);line-height:1;font-weight:400}
+.hero p{max-width:540px;margin:22px auto 32px;font-size:1.1rem;opacity:.9}
+.lights{position:absolute;top:0;left:-5%;right:-5%;height:140px}
+.lights span{position:absolute;width:8px;height:8px;border-radius:50%;background:#ffd58a;box-shadow:0 0 14px 4px rgba(255,213,138,.6);animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.4}}
+.cactus{position:absolute;bottom:0;width:90px;height:260px;background:#2c3524;border-radius:45px 45px 0 0}
+.cactus:before,.cactus:after{content:"";position:absolute;width:34px;height:110px;background:#2c3524;border-radius:17px;top:70px}
+.cactus:before{left:-36px;border-radius:17px 17px 0 17px}.cactus:after{right:-36px;top:40px}
+.c1{left:7%}.c2{right:9%;height:200px;transform:scale(.8);transform-origin:bottom}
+section{padding:96px 0}
+h2{font-family:Italiana,serif;font-size:clamp(2.4rem,5vw,3.6rem);font-weight:400;line-height:1.1;margin-bottom:10px}
+.sub{color:var(--muted);margin-bottom:40px;max-width:560px}
+.spaces{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.space .img{aspect-ratio:4/5;margin-bottom:16px}
+.space h3{font-family:Italiana,serif;font-size:1.7rem;font-weight:400}
+.space small{color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-size:.75rem}
+.quote{background:var(--night);color:#efe8da;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.quote .sub{color:#b9b29f}
+.quote label{display:block;letter-spacing:.16em;text-transform:uppercase;font-size:.75rem;margin:20px 0 8px;color:#b9b29f}
+.quote select,.quote input[type=date]{width:100%;background:transparent;border:0;border-bottom:1px solid #4a5140;color:#efe8da;padding:10px 0;font-family:inherit;font-size:1.05rem}
+.quote option{color:#222}
+.quote input[type=range]{width:100%;accent-color:var(--gold)}
+#guests{font-family:Italiana,serif;font-size:2rem}
+.res{border:1px solid #4a5140;padding:32px;align-self:start}
+.res li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #353b2d;list-style:none}
+.res .tot{font-family:Italiana,serif;font-size:3rem;color:#e2c48d;margin:18px 0 4px}
+#msg{color:#e2c48d;min-height:1.5em;margin-top:12px}
+footer{padding:30px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+.concept{display:inline-block;border:1px solid var(--olive);color:var(--olive);font-size:.7rem;padding:3px 10px;margin-left:8px;letter-spacing:.1em}
+.logo{white-space:nowrap}
+@media(max-width:560px){nav .btn{display:none}}
+@media(max-width:900px){.links{display:none}.spaces,.quote{grid-template-columns:1fr}.quote{padding:30px}.cactus{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#">Casa Saguaro</a>
+  <div class="links"><a href="#espacios">Espacios</a><a href="#cotiza">Cotiza</a></div>
+  <a class="btn" href="#cotiza">Agendar visita</a>
+</div></nav>
+
+<header class="hero">
+  <div class="lights" id="lights" aria-hidden="true"></div>
+  <div class="cactus c1" aria-hidden="true"></div><div class="cactus c2" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Bodas bajo el<br>cielo del desierto</h1>
+    <p>Jardín para eventos de hasta 400 personas, con terraza, salón climatizado y atardeceres que no necesitan decoración.</p>
+    <a class="btn" href="#cotiza">Cotiza tu evento</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="espacios">
+    <h2>Nuestros espacios</h2>
+    <p class="sub">Tres ambientes que puedes combinar según el tamaño y el estilo de tu celebración.</p>
+    <div class="spaces">
+      <div class="space"><div class="img" style="background:linear-gradient(160deg,#c9b48a,#5e6b45)"></div><small>Hasta 400 personas</small><h3>Jardín principal</h3></div>
+      <div class="space"><div class="img" style="background:linear-gradient(160deg,#e9d5b3,#b08a4a)"></div><small>Hasta 150 personas</small><h3>Terraza Palo Verde</h3></div>
+      <div class="space"><div class="img" style="background:linear-gradient(160deg,#a3a88f,#2f3327)"></div><small>Hasta 250 personas</small><h3>Salón climatizado</h3></div>
+    </div>
+  </section>
+
+  <section id="cotiza">
+    <div class="quote">
+      <div>
+        <h2>Cotiza en un minuto</h2>
+        <p class="sub">Un estimado inmediato. Te enviamos la cotización formal después de la visita.</p>
+        <label>Tipo de evento</label>
+        <select id="tipo"><option value="1">Boda</option><option value="0.9">XV años</option><option value="0.85">Evento corporativo</option><option value="0.8">Cumpleaños</option></select>
+        <label>Invitados: <span id="guests">150</span></label>
+        <input id="inv" type="range" min="50" max="400" step="10" value="150">
+        <label>Paquete</label>
+        <select id="pack"><option value="350">Solo espacio y mobiliario</option><option value="690" selected>Espacio + banquete</option><option value="980">Todo incluido (banquete, barra y DJ)</option></select>
+        <label>Fecha tentativa</label><input type="date" id="fecha">
+      </div>
+      <div class="res">
+        <ul id="lines"></ul>
+        <div class="tot" id="tot">$0</div>
+        <small style="color:#b9b29f">Estimado con IVA incluido. Sujeto a disponibilidad.</small>
+        <button class="btn" id="go" style="margin-top:22px;width:100%">Agendar visita</button>
+        <div id="msg"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© Casa Saguaro Jardín de Eventos <span class="concept">PROYECTO CONCEPTO · negocio ficticio</span></div></footer>
+<script>
+const L=document.getElementById('lights');for(let i=0;i<34;i++){const s=document.createElement('span');const x=i/33*100;s.style.left=x+'%';s.style.top=(40+Math.sin(i/33*Math.PI*3)*26)+'px';s.style.animationDelay=(i%7)*.4+'s';L.appendChild(s)}
+const $=id=>document.getElementById(id);
+function upd(){const n=+$('inv').value,p=+$('pack').value,f=+$('tipo').value;$('guests').textContent=n;
+ const base=n*p*f,renta=12000;const tipo=$('tipo').selectedOptions[0].text;
+ $('lines').innerHTML=`<li><span>${tipo}</span><span>${n} invitados</span></li><li><span>${$('pack').selectedOptions[0].text}</span><span>$${Math.round(base).toLocaleString('es-MX')}</span></li><li><span>Renta del espacio</span><span>$${renta.toLocaleString('es-MX')}</span></li>`;
+ $('tot').textContent='$'+Math.round(base+renta).toLocaleString('es-MX')}
+['inv','pack','tipo'].forEach(i=>$(i).oninput=upd);upd();
+$('go').onclick=()=>{$('msg').textContent='Te contactaríamos para agendar tu visita al jardín. (Demo)'};
+</script>
+</body>
+</html>
