@@ -65,6 +65,12 @@
     'contact.mail': 'Email',
     'contact.phone': 'Phone and WhatsApp',
     'contact.city': 'City',
+    'quote.t': 'Open to project quotes',
+    'quote.p': 'I build websites, mobile apps and custom systems for businesses and professionals. Tell me about your idea and I will prepare a quote.',
+    'quote.wa': 'Get a quote on WhatsApp',
+    'quote.mail': 'Send an email',
+    'wa.text': 'Get a quote',
+    'wa.label': 'Message me on WhatsApp',
     'contact.cityv': 'Hermosillo, Sonora, Mexico'
   };
 
@@ -78,8 +84,16 @@
 
   var textNodes = document.querySelectorAll('[data-i18n]');
   var altNodes = document.querySelectorAll('[data-i18n-alt]');
+  var labelNodes = document.querySelectorAll('[data-i18n-label]');
+  var waLinks = document.querySelectorAll('[data-wa]');
+  var WA_NUMBER = '526621448882';
+  var WA_TEXT = {
+    es: 'Hola Jesús, vi tu portafolio y me gustaría cotizar un proyecto.',
+    en: 'Hi Jesús, I saw your portfolio and would like a quote for a project.'
+  };
   textNodes.forEach(function (el) { el.dataset.es = el.textContent; });
   altNodes.forEach(function (el) { el.dataset.esAlt = el.alt; });
+  labelNodes.forEach(function (el) { el.dataset.esLabel = el.getAttribute('aria-label'); });
 
   function setLang(lang) {
     if (lang !== 'en') lang = 'es';
@@ -90,6 +104,13 @@
     altNodes.forEach(function (el) {
       var key = el.dataset.i18nAlt;
       el.alt = lang === 'en' && EN[key] ? EN[key] : el.dataset.esAlt;
+    });
+    labelNodes.forEach(function (el) {
+      var key = el.dataset.i18nLabel;
+      el.setAttribute('aria-label', lang === 'en' && EN[key] ? EN[key] : el.dataset.esLabel);
+    });
+    waLinks.forEach(function (a) {
+      a.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(WA_TEXT[lang]);
     });
     document.documentElement.lang = lang;
     document.title = META[lang].title;
