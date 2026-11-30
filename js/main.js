@@ -10,7 +10,7 @@
     'nav.skills': 'Skills',
     'nav.contact': 'Contact',
     'hero.role': 'Full-stack Developer · Web · Mobile',
-    'hero.punch': 'Your idea deserves to launch. I build the rocket.',
+    'hero.punch': 'Your website, ready in 7 days.',
     'hero.lead': 'Complete applications, from the database and the server to the screen, made in Hermosillo, Sonora, Mexico.',
     'hero.cta1': 'See projects',
     'hero.cta2': 'Contact',
